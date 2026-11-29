@@ -1,0 +1,45 @@
+{
+  "delivery_delay_vs_reviews": {
+    "test_name": "One-Sided Mann-Whitney U Test",
+    "on_time_n": 89443,
+    "on_time_mean": 4.29,
+    "on_time_median": 5.0,
+    "late_n": 6381,
+    "late_mean": 2.27,
+    "late_median": 1.0,
+    "u_statistic": 467426830.5,
+    "p_value": 0.0,
+    "effect_size_name": "Rank-Biserial Correlation (r)",
+    "effect_size": 0.638,
+    "takeaway": "Late deliveries suffer a steep drop in customer satisfaction compared to on-time orders."
+  },
+  "payment_method_vs_cancellation": {
+    "test_name": "Chi-Square Test of Independence",
+    "chi2_statistic": 248.44,
+    "degrees_of_freedom": 3,
+    "p_value": 1.425596379620283e-53,
+    "effect_size_name": "Cram\u00e9r's V",
+    "effect_size": 0.05,
+    "cancel_rates_pct": {
+      "boleto": 0.48,
+      "credit_card": 0.58,
+      "debit_card": 0.46,
+      "voucher": 2.79
+    },
+    "takeaway": "Order cancellation rates depend significantly on the payment method selected at checkout."
+  },
+  "installments_vs_order_value": {
+    "test_name": "One-Sided Mann-Whitney U + 95% Welch CI",
+    "single_pay_n": 23216,
+    "single_pay_mean_brl": 100.59,
+    "single_pay_median_brl": 71.38,
+    "installment_pay_n": 49113,
+    "installment_pay_mean_brl": 196.89,
+    "installment_pay_median_brl": 134.25,
+    "p_value": 0.0,
+    "mean_uplift_brl": 96.3,
+    "ci_95_low_brl": 93.41,
+    "ci_95_high_brl": 99.18,
+    "takeaway": "Multi-month installment buyers spend significantly more per order than single-payment buyers."
+  }
+}
